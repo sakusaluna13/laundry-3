@@ -1,0 +1,1 @@
+<div class="glass-panel p-5 text-center"><h2>Halaman tidak ditemukan</h2><a href="index.php">Kembali ke beranda</a></div>
